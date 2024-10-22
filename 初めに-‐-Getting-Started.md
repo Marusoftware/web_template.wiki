@@ -1,6 +1,16 @@
 このテンプレートを用いて開発を始める方法を示します。
 This is how to start developing with this template.
 
-1. Fork   
-まず、このレポジトリをフォークしてください。右上のフォークボタンを押すと実行できます。
-First, fork this repository. You can do it with press the right top "fork" button.
+1. Copy template   
+まず、このレポジトリをテンプレートとしてコピーしてください。2通り方法があります。
+- フォークする   
+右上のフォークボタンを押してこのレポジトリをフォークします。
+フォークを行うと、このレポジトリの履歴を受け継いた状態で新たなレポジトリが作成されます。
+また、githubのweb UI上でテンプレート側の変更を取り入れるという操作も可能です。
+- テンプレートとして使用する   
+右上の"Use as template"ボタンを押すと、このレポジトリの内容だけを引き継いで新たなプロジェクトが作成されます。
+(このレポジトリの履歴は引き継がれません。)
+
+2. Rewrite stub "changeme" project name   
+このテンプレートでは、パッケージマネージャなどのプロジェクト名が"changeme"に設定されています。
+手順1を行ったあと、新たなレポジトリにてすべての"changeme"をあなたのプロジェクト名に変更してください
