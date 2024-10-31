@@ -22,3 +22,6 @@ This is how to start developing with this template.
 > Tips:   
 > Windowsへのdocker desktopインストールの際には、先にWSLを使用できる状態にすることをおすすめします。
 > なお、このレポジトリをWSL環境下にcloneする必要は基本的にはありません。
+
+4. 開発を始める   
+「[開発環境について](./開発環境について)」ページにて開発環境に関する説明を行っています。ここでは、各フレームワークに関することも説明しています。
