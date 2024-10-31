@@ -14,3 +14,11 @@ This is how to start developing with this template.
 2. Rewrite stub "changeme" project name   
 このテンプレートでは、パッケージマネージャなどのプロジェクト名が"changeme"に設定されています。
 手順1を行ったあと、新たなレポジトリにてすべての"changeme"をあなたのプロジェクト名に変更してください
+
+3. 開発環境の準備   
+開発環境を立ち上げる前に、docker CE(composeプラグインも必須です)をインストールしておく必要があります。
+インストール方法は、[こちら](https://docs.docker.com/engine/install/)をご覧ください(なお、WindowsやmacOSへのインストール時には、CEは利用できませんので、代わりにdocker desktopをインストールしてください)。
+
+> Tips:   
+> Windowsへのdocker desktopインストールの際には、先にWSLを使用できる状態にすることをおすすめします。
+> なお、このレポジトリをWSL環境下にcloneする必要は基本的にはありません。
