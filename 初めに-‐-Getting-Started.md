@@ -3,11 +3,12 @@ This is how to start developing with this template.
 
 1. Copy template   
 まず、このレポジトリをテンプレートとしてコピーしてください。2通り方法があります。
-- フォークする   
+First, please copy this repository as a template. There are two ways.
+- フォークする/Fork it   
 右上のフォークボタンを押してこのレポジトリをフォークします。
 フォークを行うと、このレポジトリの履歴を受け継いた状態で新たなレポジトリが作成されます。
 また、githubのweb UI上でテンプレート側の変更を取り入れるという操作も可能です。
-- テンプレートとして使用する   
+- [テンプレートとして使用する](https://github.com/new?template_name=web_template&template_owner=Marusoftware)   
 右上の"Use as template"ボタンを押すと、このレポジトリの内容だけを引き継いで新たなプロジェクトが作成されます。
 (このレポジトリの履歴は引き継がれません。)
 
